@@ -1,0 +1,12 @@
+{
+  "items": [
+    {
+      "title": "Patch 0.1.0 — Beta",
+      "date": "2025-09-10T08:00:00Z",
+      "body": "Inventory, new enemies and locations",
+      "image": "/assets/uploads/alpha.jpg",
+      "slug": "alpha-010",
+      "tags": ["alpha","patch"]
+    }
+  ]
+}

@@ -1,0 +1,390 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overscroll-behavior: none;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(145deg, #1a0033, #25004d);
+  font-family: 'Inter', sans-serif;
+  color: white;
+  line-height: 1.6;
+  overflow-x: hidden;
+  box-shadow: 0 0 20px #9900ff88;
+  overscroll-behavior: none;
+}
+header h1 {
+  font-size: 3rem;
+  color: #bb55ff;
+  margin-bottom: 10px;
+}
+
+header p {
+  color: #ccc;
+  font-size: 1.2rem;
+}
+
+/* Sections */
+.block {
+ box-shadow: 0 0 20px #9900ff88;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 30px 10%;
+  flex-direction: row;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease;
+}
+
+.block.reverse {
+  flex-direction: row-reverse;
+}
+
+.block.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.text, .image {
+  flex: 1;
+  min-width: 300px;
+}
+
+.text h2 {
+  color: #ffb3ff;
+  margin-bottom: 15px;
+}
+
+.text ul {
+  padding-left: 20px;
+}
+
+.image {
+  position: relative;
+}
+
+.image img {
+  width: 100%;
+  border-radius: 0 60px 0 0;
+  object-fit: cover;
+  max-height: 400px;
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.1);
+}
+
+/* Alternate clip effect for left image */
+.block.reverse .image img {
+  border-radius: 60px 0 0 0;
+}
+
+footer {
+  text-align: center;
+  font-size: 0.9em;
+  padding: 40px 20px;
+  color: #aaa;
+}
+
+/* ✅ Responsive fix */
+@media (max-width: 768px) {
+  .block {
+    flex-direction: column !important;
+    text-align: center;
+  }
+
+  .image img {
+    border-radius: 20px;
+    max-height: 300px;
+  }
+}
+
+header {
+  text-align: center;
+  padding: 20px 0 10px;
+  margin: 0;
+}
+
+.logo-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.logo {
+  max-width: 50%;
+  display: block;
+  margin: 0 auto;
+  filter: drop-shadow(0 0 10px #bb55ff) drop-shadow(0 0 20px #7700ff);
+  transition: filter 0.3s ease;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 20px #ff66ff) drop-shadow(0 0 40px #bb55ff);
+}
+
+/*easter eg sryles NOT WORKIMG */
+
+.easter-egg {
+  position: absolute;
+  top: 48%;  /* на глаз подгони к треугольнику на букве А */
+  left: 24%;
+  width: 25px;
+  height: 25px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  z-index: 10;
+}
+
+/*navigation styles */
+nav {
+  display: flex;
+  justify-content: center;
+  background: #2b0040;
+  padding: 10px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+nav a:hover {
+  background: #bb55ff33;
+  box-shadow: 0 0 10px #bb55ff, 0 0 20px #7700ff;
+  color: #ff99ff;
+}
+
+
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+
+
+/*Credits styles*/
+
+.team-section {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.team-section h1 {
+  font-size: 2.5rem;
+  color: #fff;
+  text-shadow: 0 0 10px #ff00ff;
+  margin-bottom: 3rem;
+}
+
+.card {
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  background: rgba(90, 0, 150, 0.4);
+  border-radius: 15px;
+  padding: 1.5rem;
+  margin: 1rem auto;
+  max-width: 700px;
+  box-shadow: 0 0 20px #9900ff88;
+  backdrop-filter: blur(10px);
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 1.5rem;
+  border: 2px solid #ff00ff;
+  box-shadow: 0 0 10px #ff00ff;
+}
+
+.info {
+  text-align: left;
+}
+
+.name {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 0 0 5px #fff;
+}
+
+.role {
+  font-size: 1.1rem;
+  color: #aaa;
+  margin: 0.3rem 0;
+}
+
+.desc {
+  font-size: 0.95rem;
+  color: #ccc;
+  font-style: italic;
+}
+
+
+     h1 {
+      text-align: center;
+  font-size: 2rem;
+  color: #bb55ff;
+  margin-bottom: 10px;
+
+}
+
+main {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+/* Music styles */
+.music-player {
+  background-color: #330066;
+  border-radius: 12px;
+  padding: 2rem;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 0 15px #6600cc;
+}
+
+.now-playing {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.visualizer {
+  height: 50px;
+  background-color: #9900cc;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2rem;
+  font-style: italic;
+  text-align: center;
+  padding: 1rem;
+  color: #fff;
+  text-shadow: 0 0 5px #fff;
+}
+
+.playlist h2 {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.playlist ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.playlist button {
+  background-color: #220033;
+  border: 1px solid #6600cc;
+  color: #fff;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.playlist button:hover {
+  background-color: #6600cc;
+  transform: scale(1.05);
+}
+
+
+
+
+/* Join us styles */
+
+.join {
+  text-align: center;
+  padding: 60px 20px;
+}
+.join h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #ff99ff;
+}
+.join p {
+  margin-bottom: 30px;
+  color: #ccc;
+}
+.join-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.btn {
+  padding: 14px 24px;
+  border-radius: 12px;
+  font-weight: bold;
+  text-decoration: none;
+  color: white;
+  transition: all 0.3s ease;
+}
+.discord {
+  background: #5865F2;
+  box-shadow: 0 0 15px #5865F2aa;
+}
+.discord:hover {
+  background: #4752c4;
+  box-shadow: 0 0 25px #5865F2;
+}
+.steam {
+  background: #1b2838;
+  box-shadow: 0 0 15px #1b2838aa;
+}
+.steam:hover {
+  background: #0e141c;
+  box-shadow: 0 0 25px #1b2838;
+}
+
+
+
+/*gallery styles*/
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.gallery img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px}
+figcaption{opacity:.8;font-size:.9rem;margin-top:6px}
+#lightbox{border:0;padding:0;background:#0008}
+#lightbox img{max-width:90vw;max-height:80vh;border-radius:16px}
+
+.gallery a {
+  display: block;
+  overflow: hidden;        /* чтобы glow не вылезал */
+  border-radius: 16px;
+  text-decoration: none;
+   font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  text-align: center;
+  color: #9900cc;
+  text-transform: uppercase;
+ 
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 16px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery a:hover img {
+  transform: scale(1.05);  /* лёгкое приближение */
+  box-shadow: 0 0 20px #bb55ff88,
+              0 0 40px #7700ff55;
+}

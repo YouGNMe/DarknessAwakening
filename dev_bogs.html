@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Darkness Awakening: Eclipse Protocol</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+   <header>
+   <div class="logo-wrapper">
+  <img src="Darkness_Awakening_Title.PNG" alt="Darkness Awakening" class="logo" />
+  <button class="easter-egg" onclick="showJoke()" title="Click the triangle!"></button>
+</div>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="music.html">Music</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="credits.html">Credits</a>
+      <a href="dev_bogs.html">Dev Bogs</a>
+      <a href ="join.html"> Join Us</a>
+   </nav>
+  </header>
+ <body>
+    <h1>News</h1>
+    <div id="news"></div> <!-- сюда встанут новости -->
+
+    <script>
+      async function loadNews() {
+        const res = await fetch('dev_bogs.json', { cache: 'no-store' });
+        const data = await res.json();
+
+        const box = document.getElementById('news');
+        box.innerHTML = data.items
+          .map(it => `<article><h2>${it.title}</h2><p>${it.body}</p></article>`)
+          .join('');
+      }
+      loadNews();
+    </script>
+        <footer>
+          
+    © 2025 Darkness Awakening — All rights imagined.
+  </footer>
+  </body>
+</html>
